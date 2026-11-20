@@ -3541,7 +3541,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 81.28) (xy 115.57 81.28)
+			(xy 95.25 81.28) (xy 110.49 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3921,13 +3921,13 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 73.66) (xy 107.95 73.66)
+			(xy 110.49 83.82) (xy 115.57 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9058204f-a8be-4e06-b5bf-9f7b4523fc9a")
+		(uuid "8cddea4a-86ad-4a4c-9692-8e90847814af")
 	)
 	(wire
 		(pts
@@ -3981,7 +3981,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 78.74) (xy 115.57 78.74)
+			(xy 109.22 78.74) (xy 115.57 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4061,6 +4061,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 73.66) (xy 95.25 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6a36848-1749-462c-af9b-f773c66b6169")
+	)
+	(wire
+		(pts
 			(xy 106.68 76.2) (xy 115.57 76.2)
 		)
 		(stroke
@@ -4131,7 +4141,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 81.28) (xy 115.57 83.82)
+			(xy 110.49 81.28) (xy 110.49 83.82)
 		)
 		(stroke
 			(width 0)
@@ -4221,7 +4231,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 73.66) (xy 107.95 78.74)
+			(xy 109.22 73.66) (xy 109.22 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4239,6 +4249,16 @@
 		)
 		(uuid "283cfc35-6e96-429b-a2ae-3963d15606df")
 	)
+	(label "TD_P"
+		(at 110.49 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d5eb1f6-9930-43a9-9f7d-a7f30051f0be")
+	)
 	(label "XTAL_OUT"
 		(at 115.57 93.98 180)
 		(effects
@@ -4249,6 +4269,26 @@
 		)
 		(uuid "559c0287-dd2f-4b14-8bc9-a5ce37429c2e")
 	)
+	(label "RD_P"
+		(at 106.68 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "66512c0f-ce5a-4131-be35-fd841471abe8")
+	)
+	(label "TD_N"
+		(at 110.49 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "715a7bd5-5495-43f6-a765-edbad9ce4c30")
+	)
 	(label "XTAL_IN"
 		(at 115.57 91.44 180)
 		(effects
@@ -4258,6 +4298,16 @@
 			(justify right bottom)
 		)
 		(uuid "90bf7d66-47cc-4fa7-a8f9-571405fc7fb3")
+	)
+	(label "RD_N"
+		(at 109.22 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb282c7b-0a26-438f-a848-bdb5781e25a6")
 	)
 	(label "XTAL_OUT"
 		(at 35.56 161.29 180)

@@ -60,10 +60,10 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
-          "min_island_area": 10.0,
+          "min_clearance": 0.1,
+          "min_island_area": 0.0013161349,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -74,6 +74,11 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.13,
+          "via_gap": 0.0,
+          "width": 0.12
         }
       ],
       "drc_exclusions": [],
@@ -160,7 +165,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.508,
-        "min_track_width": 0.2,
+        "min_track_width": 0.1,
         "min_via_annular_width": 0.127,
         "min_via_diameter": 0.508,
         "solder_mask_to_copper_clearance": 0.0,
@@ -211,7 +216,8 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.2
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -462,7 +468,7 @@
       "extra_units": "error",
       "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
-      "footprint_link_issues": "warning",
+      "footprint_link_issues": "ignore",
       "four_way_junction": "ignore",
       "global_label_dangling": "warning",
       "ground_pin_not_ground": "warning",
@@ -470,7 +476,7 @@
       "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
-      "lib_symbol_issues": "warning",
+      "lib_symbol_issues": "ignore",
       "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
@@ -483,7 +489,7 @@
       "pin_not_connected": "error",
       "pin_not_driven": "error",
       "pin_to_pin": "ignore",
-      "power_pin_not_driven": "error",
+      "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
@@ -511,49 +517,68 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
-        "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
         "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.14,
+        "diff_pair_width": 0.12,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "ETH_DIFF",
+        "pcb_color": "rgb(255, 32, 0)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.12,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       },
       {
-        "diff_pair_gap": 0.14,
-        "diff_pair_width": 0.12,
-        "name": "ETH_DIFF",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "GNSS_RF",
+        "pcb_color": "rgb(234, 64, 255)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "tuning_profile": ""
-      },
-      {
-        "clearance": 0.15,
-        "name": "GNSS_RF",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
-        "tuning_profile": ""
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       },
       {
+        "bus_width": 12,
+        "clearance": 0.2,
         "diff_pair_gap": 0.12,
         "diff_pair_width": 0.13,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
         "name": "USB_DIFF",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(218, 209, 255)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "tuning_profile": ""
+        "track_width": 0.13,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -564,7 +589,55 @@
     "netclass_patterns": [
       {
         "netclass": "USB_DIFF",
-        "pattern": "USB*"
+        "pattern": ""
+      },
+      {
+        "netclass": "USB_DIFF",
+        "pattern": "USB_N"
+      },
+      {
+        "netclass": "USB_DIFF",
+        "pattern": "USB_P"
+      },
+      {
+        "netclass": "USB_DIFF",
+        "pattern": "STM_D_P"
+      },
+      {
+        "netclass": "USB_DIFF",
+        "pattern": "STM_D_N"
+      },
+      {
+        "netclass": "USB_DIFF",
+        "pattern": "ESP_D_N"
+      },
+      {
+        "netclass": "USB_DIFF",
+        "pattern": "ESP_D_P"
+      },
+      {
+        "netclass": "USB_DIFF",
+        "pattern": "GNSS_D_P"
+      },
+      {
+        "netclass": "ETH_DIFF",
+        "pattern": "GNSS_D_N"
+      },
+      {
+        "netclass": "ETH_DIFF",
+        "pattern": "/ethernet/RD_N"
+      },
+      {
+        "netclass": "ETH_DIFF",
+        "pattern": "/ethernet/RD_P"
+      },
+      {
+        "netclass": "ETH_DIFF",
+        "pattern": "/ethernet/TD_N"
+      },
+      {
+        "netclass": "ETH_DIFF",
+        "pattern": "/ethernet/TD_P"
       }
     ]
   },
@@ -953,7 +1026,7 @@
         "uuid": "a70dad34-b24c-4b58-b91c-f14576b5da7d"
       }
     ],
-    "used_designators": "",
+    "used_designators": "F4",
     "variants": []
   },
   "sheets": [
@@ -964,6 +1037,10 @@
     [
       "1adbda9f-efcb-4d62-ae30-fa0fccbe7f16",
       "content"
+    ],
+    [
+      "cd83e7ab-22db-42ff-a7e6-36d43df00222",
+      "esp"
     ],
     [
       "95adfb1d-f4b2-4924-8c0a-df43d58bdb39",
@@ -988,10 +1065,6 @@
     [
       "b1f00880-f738-473f-92f4-04222a609f67",
       "antenna"
-    ],
-    [
-      "cd83e7ab-22db-42ff-a7e6-36d43df00222",
-      "esp"
     ],
     [
       "a33a7fbe-117f-40f3-9eeb-50ee11d7c18f",

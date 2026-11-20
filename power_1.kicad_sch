@@ -3181,6 +3181,12 @@
 		(uuid "05f0d494-c667-4db0-ba74-fcde049cd72b")
 	)
 	(junction
+		(at 250.19 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21f6fbba-8de1-4cf3-b3eb-7f59e3037991")
+	)
+	(junction
 		(at 218.44 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3205,18 +3211,6 @@
 		(uuid "3583ff38-4461-4c0b-89f5-d2a0552a5c3a")
 	)
 	(junction
-		(at 105.41 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4d4943bb-92cb-476e-8e71-2d1b16e0b3d6")
-	)
-	(junction
-		(at 125.73 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4e5be578-b484-4b0e-82ed-cb8c436f907c")
-	)
-	(junction
 		(at 218.44 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3229,25 +3223,19 @@
 		(uuid "6b00aed7-de1f-47fe-a8ce-50528974b46b")
 	)
 	(junction
-		(at 135.89 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8172586b-3030-4e28-a235-2fdad97de2d3")
-	)
-	(junction
-		(at 264.16 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8ea7cffe-2754-491e-9d4b-4c76a9b037bd")
-	)
-	(junction
 		(at 227.33 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8fc937a0-65c0-4985-a868-9207b6f15abd")
 	)
 	(junction
-		(at 125.73 90.17)
+		(at 105.41 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94eb515f-cae7-4f36-810c-a0ef94029dc4")
+	)
+	(junction
+		(at 113.03 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a1b1d20-53bd-4662-8eb2-30b09d9169bb")
@@ -3257,12 +3245,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e109897-7bd0-446a-8d54-cd2fbbeec7b0")
-	)
-	(junction
-		(at 254 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a11a0a01-b512-46f1-91cc-235a4acca549")
 	)
 	(junction
 		(at 232.41 54.61)
@@ -3289,7 +3271,7 @@
 		(uuid "c8c733cf-5097-41ae-b37c-193888fa2fe4")
 	)
 	(junction
-		(at 254 87.63)
+		(at 242.57 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c9d492ef-06bf-41ce-90b8-f0c4ea5efb0d")
@@ -3299,6 +3281,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d57a0bc9-418d-48d5-bda6-0c6f5199c6b0")
+	)
+	(junction
+		(at 120.65 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dba0bf77-3916-489e-804f-edac696ee082")
+	)
+	(junction
+		(at 113.03 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6e7a87f-3252-49fd-881d-87fa158b806a")
+	)
+	(junction
+		(at 242.57 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ecb95d19-cc3e-4179-83b9-44372024c07a")
 	)
 	(no_connect
 		(at 177.8 64.77)
@@ -3354,16 +3354,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 57.15) (xy 107.95 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0cb175c5-8a67-4a3f-ba93-0e3d7814a795")
-	)
-	(wire
-		(pts
 			(xy 44.45 149.86) (xy 50.8 149.86)
 		)
 		(stroke
@@ -3374,7 +3364,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 90.17) (xy 105.41 90.17)
+			(xy 105.41 90.17) (xy 120.65 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3434,23 +3424,23 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 72.39) (xy 264.16 87.63)
+			(xy 105.41 57.15) (xy 113.03 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1685575f-ff0a-431a-bdd3-237afb21f633")
+	)
+	(wire
+		(pts
+			(xy 250.19 72.39) (xy 250.19 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "182c94f9-4ad4-4b77-8346-b9edab0b4e7f")
-	)
-	(wire
-		(pts
-			(xy 123.19 57.15) (xy 125.73 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e9835a7-9c1a-45f4-bc2c-3fcf449f3b97")
 	)
 	(wire
 		(pts
@@ -3514,7 +3504,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 54.61) (xy 254 66.04)
+			(xy 242.57 54.61) (xy 242.57 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3584,7 +3574,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 54.61) (xy 234.95 54.61)
+			(xy 232.41 54.61) (xy 242.57 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3601,16 +3591,6 @@
 			(type default)
 		)
 		(uuid "5c9972e3-dd30-483d-a8a3-dbebf2e8075c")
-	)
-	(wire
-		(pts
-			(xy 264.16 87.63) (xy 254 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60d4b829-c0f8-449e-8e22-7027760de5f8")
 	)
 	(wire
 		(pts
@@ -3634,6 +3614,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 57.15) (xy 139.7 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "752b91c3-2a3b-46b9-ada5-584a798304c5")
+	)
+	(wire
+		(pts
 			(xy 115.57 149.86) (xy 120.65 149.86)
 		)
 		(stroke
@@ -3641,6 +3631,16 @@
 			(type default)
 		)
 		(uuid "77d9e721-b980-4b27-a4f8-f8e4aa88b5d3")
+	)
+	(wire
+		(pts
+			(xy 267.97 54.61) (xy 266.7 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b91c476-5c45-44fe-aa79-6ca318b9c94f")
 	)
 	(wire
 		(pts
@@ -3674,7 +3674,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 72.39) (xy 125.73 90.17)
+			(xy 113.03 72.39) (xy 113.03 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3684,7 +3684,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 57.15) (xy 125.73 67.31)
+			(xy 113.03 57.15) (xy 113.03 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3694,7 +3694,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 73.66) (xy 135.89 90.17)
+			(xy 120.65 73.66) (xy 120.65 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3711,16 +3711,6 @@
 			(type default)
 		)
 		(uuid "96835a46-a384-4a34-a7af-57b373f3971f")
-	)
-	(wire
-		(pts
-			(xy 125.73 57.15) (xy 135.89 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ceef26f-8075-442a-8343-2c3c515c98df")
 	)
 	(wire
 		(pts
@@ -3744,13 +3734,13 @@
 	)
 	(wire
 		(pts
-			(xy 254 54.61) (xy 264.16 54.61)
+			(xy 113.03 57.15) (xy 120.65 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a6cdc986-2a66-48c1-a243-79bc5074c77d")
+		(uuid "a9de25cc-4028-40cd-b286-d84c76a48e1b")
 	)
 	(wire
 		(pts
@@ -3764,7 +3754,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 57.15) (xy 135.89 66.04)
+			(xy 120.65 57.15) (xy 120.65 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3781,16 +3771,6 @@
 			(type default)
 		)
 		(uuid "b716e550-77fc-49e0-936c-db77d34b8903")
-	)
-	(wire
-		(pts
-			(xy 264.16 54.61) (xy 265.43 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b774c3ea-15e9-4621-9b09-8d44740b04ce")
 	)
 	(wire
 		(pts
@@ -3834,27 +3814,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 90.17) (xy 125.73 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2eea779-b2c3-40de-b76c-f584d2b4f16d")
-	)
-	(wire
-		(pts
-			(xy 250.19 54.61) (xy 254 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb3dfced-f923-419c-af79-e75870ae87d5")
-	)
-	(wire
-		(pts
-			(xy 254 87.63) (xy 232.41 87.63)
+			(xy 232.41 87.63) (xy 250.19 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3874,7 +3834,17 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 54.61) (xy 264.16 64.77)
+			(xy 120.65 57.15) (xy 121.92 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce680cdf-1109-41dc-a433-4d56ecdb6ee2")
+	)
+	(wire
+		(pts
+			(xy 250.19 54.61) (xy 250.19 64.77)
 		)
 		(stroke
 			(width 0)
@@ -3884,13 +3854,13 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 57.15) (xy 139.7 57.15)
+			(xy 242.57 54.61) (xy 250.19 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d4b37c88-4328-4a49-b0d6-6f941cf8c347")
+		(uuid "d263323e-653b-41e6-83a3-9c18e8fc9472")
 	)
 	(wire
 		(pts
@@ -3964,13 +3934,23 @@
 	)
 	(wire
 		(pts
-			(xy 254 71.12) (xy 254 87.63)
+			(xy 242.57 71.12) (xy 242.57 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ea4c3066-5586-492a-8aef-9fc5ea6e6360")
+	)
+	(wire
+		(pts
+			(xy 250.19 54.61) (xy 251.46 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea63a771-8d12-4152-82ef-8b37e71f5990")
 	)
 	(wire
 		(pts
@@ -4014,7 +3994,7 @@
 	)
 	(global_label "EX_VBUS"
 		(shape input)
-		(at 265.43 54.61 0)
+		(at 267.97 54.61 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4024,7 +4004,7 @@
 		)
 		(uuid "01ad73c6-f6d8-4064-ae8a-5260c55f21b9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 276.6399 54.61 0)
+			(at 279.1799 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4084,30 +4064,6 @@
 			)
 		)
 	)
-	(global_label "DN"
-		(shape input)
-		(at 209.55 139.7 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1d80638e-3a1f-4f57-b6b3-5bad027b864a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.1357 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "PG_VBUS"
 		(shape input)
 		(at 46.99 154.94 180)
@@ -4153,6 +4109,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "USB_N"
+		(shape input)
+		(at 209.55 139.7 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "59b046cc-8f1c-4fa9-8de4-0e0d4a7238c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 218.6433 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -4204,7 +4184,7 @@
 			)
 		)
 	)
-	(global_label "DP"
+	(global_label "USB_P"
 		(shape input)
 		(at 189.23 139.7 180)
 		(fields_autoplaced yes)
@@ -4214,9 +4194,9 @@
 			)
 			(justify right)
 		)
-		(uuid "8ff3ebd1-e298-47b3-ba6b-b35f1f01e9d0")
+		(uuid "9f39a32a-11ca-404e-bae6-f0129e53f3fd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 183.7048 139.7 0)
+			(at 180.1972 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4336,7 +4316,7 @@
 		(dnp no)
 		(uuid "001d9ca5-8568-46ac-b614-18a40704ebb1")
 		(property "Reference" "D3"
-			(at 109.22 67.3099 90)
+			(at 102.616 72.644 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4347,7 +4327,7 @@
 			)
 		)
 		(property "Value" "ESD5V0D5-TP"
-			(at 105.918 72.898 90)
+			(at 106.934 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4645,87 +4625,6 @@
 			(project "GNSS"
 				(path "/a70dad34-b24c-4b58-b91c-f14576b5da7d/95adfb1d-f4b2-4924-8c0a-df43d58bdb39"
 					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Polyfuse")
-		(at 242.57 54.61 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "25272771-0b8a-4293-9055-944de169d3cd")
-		(property "Reference" "F4"
-			(at 242.57 48.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MF-NSMF150-2"
-			(at 242.57 50.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
-			(at 247.65 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 242.57 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ec59ac65-149e-4b3f-b849-2e8cf5f3f987")
-		)
-		(pin "1"
-			(uuid "a6b4e551-a58e-44dd-a167-bc843cfd7e3a")
-		)
-		(instances
-			(project "GNSS"
-				(path "/a70dad34-b24c-4b58-b91c-f14576b5da7d/95adfb1d-f4b2-4924-8c0a-df43d58bdb39"
-					(reference "F4")
 					(unit 1)
 				)
 			)
@@ -5546,7 +5445,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 115.57 57.15 90)
+		(at 129.54 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5557,7 +5456,7 @@
 		(fields_autoplaced yes)
 		(uuid "430951c8-d400-4e5a-a47e-98676db205b2")
 		(property "Reference" "F2"
-			(at 115.57 50.8 90)
+			(at 129.54 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5567,7 +5466,7 @@
 			)
 		)
 		(property "Value" "MF-NSMF150-2"
-			(at 115.57 53.34 90)
+			(at 129.54 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5577,7 +5476,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
-			(at 120.65 55.88 0)
+			(at 134.62 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5589,7 +5488,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 57.15 0)
+			(at 129.54 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5600,7 +5499,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 115.57 57.15 0)
+			(at 129.54 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6176,7 +6075,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 254 68.58 0)
+		(at 242.57 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6186,7 +6085,7 @@
 		(dnp no)
 		(uuid "6e31fb1e-1054-4cbf-a255-0f698aea0256")
 		(property "Reference" "C28"
-			(at 249.174 66.548 0)
+			(at 237.744 66.548 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6197,7 +6096,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 249.174 70.612 0)
+			(at 237.744 70.612 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6208,7 +6107,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 254 68.58 0)
+			(at 242.57 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6219,7 +6118,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 68.58 0)
+			(at 242.57 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6230,7 +6129,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 254 68.58 0)
+			(at 242.57 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6257,7 +6156,7 @@
 	)
 	(symbol
 		(lib_id "C0402C104K4RAC:C0402C104K4RAC")
-		(at 264.16 69.85 90)
+		(at 250.19 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6267,7 +6166,7 @@
 		(dnp no)
 		(uuid "757c639a-9def-4895-9218-acb1c075a814")
 		(property "Reference" "C47"
-			(at 260.604 66.294 90)
+			(at 246.634 66.294 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6277,7 +6176,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 260.35 70.866 90)
+			(at 246.38 70.866 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6287,7 +6186,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6299,7 +6198,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6310,7 +6209,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6322,7 +6221,7 @@
 			)
 		)
 		(property "MF" "KEMET"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6334,7 +6233,7 @@
 			)
 		)
 		(property "PACKAGE" "0402 KEMET"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6346,7 +6245,7 @@
 			)
 		)
 		(property "PRICE" "None"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6358,7 +6257,7 @@
 			)
 		)
 		(property "Package" "402-2 KEMET"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6370,7 +6269,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/C0402C104K4RAC/Kemet/view-part/?ref=eda"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6382,7 +6281,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6394,7 +6293,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/C0402C104K4RAC/Kemet/view-part/?ref=snap"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6406,7 +6305,7 @@
 			)
 		)
 		(property "MP" "C0402C104K4RAC"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6418,7 +6317,7 @@
 			)
 		)
 		(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=1766586&manufacturer=KEMET&part_name=C0402C104K4RAC&search_term=None"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6430,7 +6329,7 @@
 			)
 		)
 		(property "Description_1" "\n                        \n                            0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)\n                        \n"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6442,7 +6341,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6454,7 +6353,7 @@
 			)
 		)
 		(property "AVAILABILITY" "In Stock"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6466,7 +6365,7 @@
 			)
 		)
 		(property "PURCHASE-URL" "https://pricing.snapeda.com/search/part/C0402C104K4RAC/?ref=eda"
-			(at 264.16 69.85 0)
+			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6494,7 +6393,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 125.73 69.85 0)
+		(at 113.03 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6504,7 +6403,7 @@
 		(dnp no)
 		(uuid "77fe926f-00fa-4629-82dc-76da9dc9ef09")
 		(property "Reference" "C26"
-			(at 120.904 67.818 0)
+			(at 108.712 67.564 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6515,7 +6414,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 120.904 71.882 0)
+			(at 108.204 71.882 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6526,7 +6425,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 125.73 69.85 0)
+			(at 113.03 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6537,7 +6436,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 69.85 0)
+			(at 113.03 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6548,7 +6447,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 125.73 69.85 0)
+			(at 113.03 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6652,7 +6551,7 @@
 	)
 	(symbol
 		(lib_id "C0402C104K4RAC:C0402C104K4RAC")
-		(at 135.89 71.12 90)
+		(at 120.65 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6662,7 +6561,7 @@
 		(dnp no)
 		(uuid "7f895c6e-69dd-4ccc-8747-2d8988ce8d76")
 		(property "Reference" "C27"
-			(at 132.334 67.564 90)
+			(at 117.094 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6672,7 +6571,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 132.08 72.136 90)
+			(at 116.84 72.136 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6682,7 +6581,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6694,7 +6593,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6705,7 +6604,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6717,7 +6616,7 @@
 			)
 		)
 		(property "MF" "KEMET"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6729,7 +6628,7 @@
 			)
 		)
 		(property "PACKAGE" "0402 KEMET"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6741,7 +6640,7 @@
 			)
 		)
 		(property "PRICE" "None"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6753,7 +6652,7 @@
 			)
 		)
 		(property "Package" "402-2 KEMET"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6765,7 +6664,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/C0402C104K4RAC/Kemet/view-part/?ref=eda"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6777,7 +6676,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6789,7 +6688,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/C0402C104K4RAC/Kemet/view-part/?ref=snap"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6801,7 +6700,7 @@
 			)
 		)
 		(property "MP" "C0402C104K4RAC"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6813,7 +6712,7 @@
 			)
 		)
 		(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=1766586&manufacturer=KEMET&part_name=C0402C104K4RAC&search_term=None"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6825,7 +6724,7 @@
 			)
 		)
 		(property "Description_1" "\n                        \n                            0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)\n                        \n"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6837,7 +6736,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6849,7 +6748,7 @@
 			)
 		)
 		(property "AVAILABILITY" "In Stock"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6861,7 +6760,7 @@
 			)
 		)
 		(property "PURCHASE-URL" "https://pricing.snapeda.com/search/part/C0402C104K4RAC/?ref=eda"
-			(at 135.89 71.12 0)
+			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7417,6 +7316,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 259.08 54.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bc9796df-b7c5-40e6-9046-7f4f11793dec")
+		(property "Reference" "F4"
+			(at 259.08 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MF-NSMF150-2"
+			(at 259.08 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(at 264.16 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 259.08 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "772fb5b5-cc47-4d2f-bbce-0ef56e6d7ede")
+		)
+		(pin "1"
+			(uuid "e7f3ebe2-38a5-4bf4-bec2-05bd620221e5")
+		)
+		(instances
+			(project "GNSS"
+				(path "/a70dad34-b24c-4b58-b91c-f14576b5da7d/95adfb1d-f4b2-4924-8c0a-df43d58bdb39"
+					(reference "F4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ESD5V0D5-TP:ESD5V0D5-TP")
 		(at 232.41 58.42 270)
 		(unit 1)
@@ -7428,7 +7408,7 @@
 		(dnp no)
 		(uuid "c767f659-ff59-469c-b0c8-9697f5ea89a1")
 		(property "Reference" "D11"
-			(at 236.22 64.7699 90)
+			(at 233.172 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7439,7 +7419,7 @@
 			)
 		)
 		(property "Value" "ESD5V0D5-TP"
-			(at 233.426 70.358 90)
+			(at 234.188 72.136 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
