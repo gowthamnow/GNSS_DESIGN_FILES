@@ -52,7 +52,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "00000000_00000000_0ffcfff5_5fff5dfd",
+    "visible_layers": "ffffffff_ffffffff_affefff5_7755ffe5",
     "zone_display_mode": 0
   },
   "git": {

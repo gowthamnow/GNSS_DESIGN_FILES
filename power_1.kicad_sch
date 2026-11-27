@@ -4457,10 +4457,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8f131a14-4bbb-4b5e-b648-513b3a8753e2")
+			(uuid "07436f5d-24ee-4289-b4aa-0686dff416c0")
 		)
 		(pin "2"
-			(uuid "cf4776ef-0212-4918-9755-5c74433ebd6d")
+			(uuid "27990518-a580-43b9-9edc-295d6c157bdb")
 		)
 		(instances
 			(project "GNSS"
@@ -4539,7 +4539,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d6261f32-50fb-493a-8e2a-ae5887c56c07")
+			(uuid "bd9f511e-b95d-4160-a021-d1071ff9c9fd")
 		)
 		(instances
 			(project "GNSS"
@@ -4619,7 +4619,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "03bc3498-6345-4e41-abcb-8eb33429afde")
+			(uuid "2d14ee78-7e7b-4579-9cef-cf5889351311")
 		)
 		(instances
 			(project "GNSS"
@@ -4697,10 +4697,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "78e3a96f-a263-4cd2-b68e-ed79b81badbb")
+			(uuid "a760ddc3-5a71-4cd4-ad3e-3519795656c4")
 		)
 		(pin "1"
-			(uuid "880da191-ae53-44ae-b4f7-ae2f48632d47")
+			(uuid "c671d0c2-c774-480b-9228-cdc4ace61f24")
 		)
 		(instances
 			(project "GNSS"
@@ -4778,7 +4778,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7447705f-931d-4d4f-aca8-83dc5fa93623")
+			(uuid "df8c60f3-16d5-4228-9d8a-7e22a9baf36d")
 		)
 		(instances
 			(project "GNSS"
@@ -4857,7 +4857,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7cc1e973-1edf-444a-b167-02895b1402d8")
+			(uuid "dc9c4442-7319-4599-b058-220e0d280959")
 		)
 		(instances
 			(project "GNSS"
@@ -4935,7 +4935,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f958a848-6325-41d8-adc9-88d96c473fef")
+			(uuid "36405be0-5ed6-4375-a6fd-d5c095109c0f")
 		)
 		(instances
 			(project "GNSS"
@@ -5121,28 +5121,28 @@
 			)
 		)
 		(pin "6"
-			(uuid "4aa2be7c-521f-4232-aa3c-b98552ea60e0")
+			(uuid "12c08ceb-1bb4-4e3d-9168-bdca1f8b9f19")
 		)
 		(pin "2"
-			(uuid "ee1709fe-2bae-419b-a9a6-1775003a55b0")
+			(uuid "26f25884-7434-4f67-a4e6-79dddeb0e523")
 		)
 		(pin "3"
-			(uuid "b448b632-be9d-41ed-aef5-4c2b2e01a211")
+			(uuid "b06fb5d7-0ea6-4204-8da2-1362821240f8")
 		)
 		(pin "8"
-			(uuid "a15ede24-4dc1-44f2-a04f-d81c9e1c2ee8")
+			(uuid "eeebdd69-7c56-4ee1-960e-d553504b246d")
 		)
 		(pin "1"
-			(uuid "94be9a9c-7265-4e99-9407-15d44ee50ab5")
+			(uuid "614f30ca-947f-4e82-8899-fd3a0e10f692")
 		)
 		(pin "4"
-			(uuid "8a8e1c5e-0fde-4536-8d03-81a4d475c7d4")
+			(uuid "45758b97-12ee-4381-bbf3-53ed35331742")
 		)
 		(pin "7"
-			(uuid "d655af80-7b34-40d8-a6cb-2f00f30c2a80")
+			(uuid "52260a62-7eab-43cc-9ebe-5fb756a4d187")
 		)
 		(pin "5"
-			(uuid "e9db8469-af1b-498e-a267-57d1b576b441")
+			(uuid "9ce94e4c-7bed-4f10-bd67-bcc3a34c57f7")
 		)
 		(instances
 			(project "GNSS"
@@ -5306,52 +5306,52 @@
 			)
 		)
 		(pin "A7"
-			(uuid "e860bd1a-53f9-448e-b0b4-93a0545807c7")
+			(uuid "a5937120-3c57-46ca-9033-03d859f20077")
 		)
 		(pin "A4_B9"
-			(uuid "69e12d04-1967-450e-b09d-3086ba2b7ce7")
+			(uuid "e3e4275b-833b-4a2a-a867-5348bff7aec3")
 		)
 		(pin "B4_A9"
-			(uuid "fcfd3eb2-f199-4e65-a072-6051409cb603")
+			(uuid "d775451e-6a04-47c7-ac54-56805e852f12")
 		)
 		(pin "A8"
-			(uuid "e5ade90b-1a7c-48fb-99c6-4373651995b6")
+			(uuid "6e959bcd-dd3b-4a65-9be9-e4546bcdc289")
 		)
 		(pin "B5"
-			(uuid "c1ac0506-3ad1-459b-a86d-be060498c79d")
+			(uuid "7f75c4cb-25d9-4300-8123-3fdb3fedca3c")
 		)
 		(pin "B8"
-			(uuid "ccf70c1a-2186-4ab5-9840-a7989cdf39f4")
+			(uuid "d7f31cf0-b7b9-4099-8d2c-a5bb2395b50c")
 		)
 		(pin "SH3"
-			(uuid "c40955a8-4562-484d-adac-3db80ea36acd")
+			(uuid "a8c55b1b-ff15-42d4-962e-80e28f491517")
 		)
 		(pin "B7"
-			(uuid "89394369-f5c4-4c17-b91e-4c26f56e53f9")
+			(uuid "f39e9a85-136e-4621-8349-b784cca4a478")
 		)
 		(pin "A1_B12"
-			(uuid "f049a2f4-3250-4bde-a5a8-38296a9d8598")
+			(uuid "db7cbe85-dade-4114-82b6-29d177132918")
 		)
 		(pin "A6"
-			(uuid "d3d2492f-ad6c-4027-935f-682c3ee66ef4")
+			(uuid "71992102-1edc-45a3-b61e-cdc3e5fc8525")
 		)
 		(pin "B1_A12"
-			(uuid "755b0dc1-ea60-4226-8470-a6431fd19405")
+			(uuid "4bd10ba0-c0c2-4e17-a0d5-e523571d84e7")
 		)
 		(pin "B6"
-			(uuid "a2999890-b4a1-4afe-ba17-db7734229f8b")
+			(uuid "ff232baa-5995-4d64-962a-f752dd9acb3a")
 		)
 		(pin "SH2"
-			(uuid "042325e5-e7bd-4111-8b76-2962c6f1d28a")
+			(uuid "17979ad9-5f9d-4e1a-ad32-15ff79b32c97")
 		)
 		(pin "SH4"
-			(uuid "ca49ce69-cfc3-4948-9894-552a592fdc00")
+			(uuid "34b9cd36-41ee-4c07-89be-83ca9ca34a54")
 		)
 		(pin "SH1"
-			(uuid "51a4f119-0047-4337-88f1-5be418c7d58a")
+			(uuid "ea05d85d-ac4d-4fa2-874c-9df050556f1f")
 		)
 		(pin "A5"
-			(uuid "4bc4c94a-d5fe-40e4-8edd-f2c254657e4b")
+			(uuid "e55e77f7-6957-4830-b4be-0c2941601e2f")
 		)
 		(instances
 			(project "GNSS"
@@ -5429,10 +5429,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8d816208-bce2-4020-91c1-415e97e6674c")
+			(uuid "d248ddf2-fc1d-47d5-ba28-c420aa53458a")
 		)
 		(pin "1"
-			(uuid "e767a6dc-fdbe-47f8-9030-9168e70ee9ed")
+			(uuid "0e97df7b-605a-4104-b2e0-0bfdc8ae0eb6")
 		)
 		(instances
 			(project "GNSS"
@@ -5510,10 +5510,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "3735f8e9-fa24-4c0e-bba0-0d1f658682e5")
+			(uuid "8c615e64-0f0e-4234-921f-d7a36cdb1cf1")
 		)
 		(pin "1"
-			(uuid "2ce00abb-2d00-4eea-b524-a2c1b8632939")
+			(uuid "bf7e89a5-6eb5-4587-b389-746daecad114")
 		)
 		(instances
 			(project "GNSS"
@@ -5591,7 +5591,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ea28ac00-4f6c-4fe2-8e1f-7d8295d65b7b")
+			(uuid "6307fc0f-99c8-45c8-8b90-e2e6c8ba1bcb")
 		)
 		(instances
 			(project "GNSS"
@@ -5669,7 +5669,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "617fad7d-59e0-427f-b94f-25e0fc90af4a")
+			(uuid "070f3269-f5f5-4534-9131-5f1f33a67c9d")
 		)
 		(instances
 			(project "GNSS"
@@ -5748,7 +5748,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "bb05117c-0d76-4700-aabb-4f99678b690b")
+			(uuid "879fd83a-7376-492d-b0e1-146b9fd1817c")
 		)
 		(instances
 			(project "GNSS"
@@ -5826,10 +5826,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "2787538a-7298-435c-9e28-fa24ba039099")
+			(uuid "0a4b8f5a-fbfc-4870-af05-f8426c1523f2")
 		)
 		(pin "1"
-			(uuid "35524529-f397-40da-a239-aa1a749e2a3e")
+			(uuid "732e5870-50f1-467c-a290-88ddfbea9e68")
 		)
 		(instances
 			(project "GNSS"
@@ -5906,7 +5906,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c5f62445-67eb-4fc7-b8b6-4bf876bd68f7")
+			(uuid "40ffa6a4-0d68-4fe0-a3fb-751899ea2f9d")
 		)
 		(instances
 			(project "GNSS"
@@ -5984,7 +5984,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0d82649a-940e-4429-8534-361fd65bfe01")
+			(uuid "cd70fbe2-9842-47cd-9024-b7c9f18fc0b0")
 		)
 		(instances
 			(project "GNSS"
@@ -6062,7 +6062,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c8793d17-87fb-4ffd-8f97-8790853a47b0")
+			(uuid "ef71e544-2900-45ed-a203-92f25b0372f6")
 		)
 		(instances
 			(project "GNSS"
@@ -6140,10 +6140,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4db8a658-48f9-4998-ae41-e3eb0c35e775")
+			(uuid "e37e394b-f392-4b9c-ad54-aed525942032")
 		)
 		(pin "2"
-			(uuid "d8ce8db1-a0b9-42ee-ad90-b46f3c5ad7e5")
+			(uuid "623315c0-ef78-455e-9834-ab88b90af04b")
 		)
 		(instances
 			(project "GNSS"
@@ -6377,10 +6377,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2468924e-99e7-4037-acc7-6d8f6af3ee09")
+			(uuid "aaa41e52-dcd2-4b90-993a-d96066ee0537")
 		)
 		(pin "2"
-			(uuid "97e7f29d-e75d-4d93-ab30-9a2f88f0fc56")
+			(uuid "e123ac34-9dd8-4a6a-a9f4-03a108436c1b")
 		)
 		(instances
 			(project "GNSS"
@@ -6458,10 +6458,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f81bc036-4241-4813-880a-d5f71f98308c")
+			(uuid "88aa0237-4e27-4b14-a701-cdb709daa3ba")
 		)
 		(pin "2"
-			(uuid "547a3437-5584-4718-9f35-4b38edd92ae3")
+			(uuid "8059dedb-ac7a-4731-9267-0a3c09258713")
 		)
 		(instances
 			(project "GNSS"
@@ -6538,7 +6538,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fa58ee06-b056-4af7-83b3-2c1b3f6e7c87")
+			(uuid "2af766d4-5301-4c2a-80a6-20de48b00fc3")
 		)
 		(instances
 			(project "GNSS"
@@ -6772,10 +6772,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ca1f9f6c-b760-4c7c-b366-e918b715d559")
+			(uuid "8f0f8b93-3e68-4825-a97a-7cdae310e4c2")
 		)
 		(pin "2"
-			(uuid "93fbc13e-ed3e-47a8-8312-d7152c08d983")
+			(uuid "7aed7a0e-0e79-4ce2-b0f6-f027bc071647")
 		)
 		(instances
 			(project "GNSS"
@@ -6939,52 +6939,52 @@
 			)
 		)
 		(pin "A7"
-			(uuid "91bc1d28-fc5d-4023-861b-d3ee820a7bab")
+			(uuid "8a2271f6-e60e-4d43-a97b-fb567bfe4bf2")
 		)
 		(pin "A4_B9"
-			(uuid "01b66503-489b-426b-a2e2-ac03af55adc6")
+			(uuid "8894c074-7917-4165-88e3-db2955f59113")
 		)
 		(pin "B4_A9"
-			(uuid "e4b79a32-9e4a-4595-95c6-e5b8e025f505")
+			(uuid "e1b9dac2-b67e-4020-8104-3f46896f8208")
 		)
 		(pin "A8"
-			(uuid "0294ef90-21cd-4ec0-a0ee-158e5dbe7dda")
+			(uuid "5f8d7f75-dcf6-4e56-9d7e-19f92ada8148")
 		)
 		(pin "B5"
-			(uuid "6550e298-e9b2-40d9-973c-12b388e8cc76")
+			(uuid "074b267b-964c-4a22-a541-f984a926b3e8")
 		)
 		(pin "B8"
-			(uuid "3e9ccfab-76ba-4155-a877-ff8e5cee9e75")
+			(uuid "69df0066-fafe-4483-afcd-5d0c75c2955b")
 		)
 		(pin "SH3"
-			(uuid "4f54bc0c-5ce1-4774-a200-51759c044fa4")
+			(uuid "edec1615-b65c-41cf-9d58-5b425c51540e")
 		)
 		(pin "B7"
-			(uuid "42ccd8b1-2d38-4974-8488-97939d881ed0")
+			(uuid "fa48ba2f-db1d-46f0-b8cb-4de551d20850")
 		)
 		(pin "A1_B12"
-			(uuid "3d97cc71-780c-4f63-bbd3-3ce7dfae3471")
+			(uuid "68251d4d-9ae3-4368-ad94-c9a1e2e6d96b")
 		)
 		(pin "A6"
-			(uuid "68c109f8-e20c-4a7f-b7d8-241db62e9850")
+			(uuid "31d595fe-7d57-44f3-a5dc-4bf4d6f6004a")
 		)
 		(pin "B1_A12"
-			(uuid "ecd37d20-3276-4b8d-8118-cbc7127abc9f")
+			(uuid "e2f54057-9bfc-4b40-8410-14f86d4d60b8")
 		)
 		(pin "B6"
-			(uuid "aa917039-d87c-47d0-97fc-0b5f93243a0d")
+			(uuid "e0e0f1d4-8ea9-4220-b05e-b981ddd9b0f2")
 		)
 		(pin "SH2"
-			(uuid "2ed7d914-5909-49ab-9b27-b07fc3a630f0")
+			(uuid "33fe7772-bf85-4b19-9369-0e28f7f3910e")
 		)
 		(pin "SH4"
-			(uuid "b46a2d52-6e13-40dc-9351-c0726f79ae6e")
+			(uuid "5c7b1337-3a36-49f7-b9be-3598a02a4dda")
 		)
 		(pin "SH1"
-			(uuid "23ffa522-cfa4-4be2-9da6-b42a000cf2c2")
+			(uuid "09f68d85-0f1c-4bb8-a78b-9bbb9ffd25b4")
 		)
 		(pin "A5"
-			(uuid "46763baf-9e24-4f61-8c7b-38fe3a752d7f")
+			(uuid "7e2659c9-ee06-44d6-a2e8-b8cf4891de90")
 		)
 		(instances
 			(project "GNSS"
@@ -7062,7 +7062,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "cc680e94-ab10-4335-986d-28ca0022ad3e")
+			(uuid "519dd166-9780-4d51-bd88-5489eca0c386")
 		)
 		(instances
 			(project "GNSS"
@@ -7139,13 +7139,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "d19324d9-3462-4522-a3cf-d91af98fa897")
+			(uuid "04a1ec32-5183-49c8-adcf-eafcc0733ae3")
 		)
 		(pin "1"
-			(uuid "bb64e8bd-fa69-46dd-96eb-29b60d006b6b")
+			(uuid "b57397fa-c412-40e9-88c7-9fee3a7cd62b")
 		)
 		(pin "3"
-			(uuid "e4898eb6-9540-43ef-b0de-0a274f18f4f8")
+			(uuid "c8893bf3-6038-42a2-9cb2-fe65b86700f8")
 		)
 		(instances
 			(project "GNSS"
@@ -7223,10 +7223,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "27c6f50f-af58-4a14-86d2-a0450fb9f915")
+			(uuid "69434a48-d6a7-431a-a5b3-f071cf775e10")
 		)
 		(pin "1"
-			(uuid "605acdbf-b41c-42a9-a232-53a8f9dcdbfa")
+			(uuid "9e9d5017-fc43-4682-a22a-d2702ae45ecc")
 		)
 		(instances
 			(project "GNSS"
@@ -7304,7 +7304,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "95c5cdbc-e354-47c2-9d17-6091afe511b5")
+			(uuid "217df25c-0a67-4b49-8a23-e53fe65760c6")
 		)
 		(instances
 			(project "GNSS"
@@ -7382,10 +7382,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "772fb5b5-cc47-4d2f-bbce-0ef56e6d7ede")
+			(uuid "0b4ab31c-3906-4ce0-8123-2a82470e745e")
 		)
 		(pin "1"
-			(uuid "e7f3ebe2-38a5-4bf4-bec2-05bd620221e5")
+			(uuid "d1112da7-193f-42c8-9051-491322f7a899")
 		)
 		(instances
 			(project "GNSS"
@@ -7549,10 +7549,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "52d98079-52ec-4a87-869e-cf7dbb94edc8")
+			(uuid "1a54f480-6692-4717-861b-f3fe634040e0")
 		)
 		(pin "2"
-			(uuid "98c5241f-130f-4561-b70d-db54acb8e4c4")
+			(uuid "f1814425-ce63-407a-8001-6edeeb3ed8ba")
 		)
 		(instances
 			(project "GNSS"
@@ -7572,7 +7572,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d2adb1c0-6fe2-47eb-8337-f84535607490")
 		(property "Reference" "FB13"
@@ -7629,10 +7629,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3ec11193-6eba-469d-a8c3-e27d7a89cadd")
+			(uuid "ff657e05-25df-426a-8b36-f276da33286d")
 		)
 		(pin "2"
-			(uuid "dd2fc9c5-6047-4aee-9983-9a3474bd26e2")
+			(uuid "4a0c6ee7-50c1-4c3e-b063-d62c117d8187")
 		)
 		(instances
 			(project "GNSS"
@@ -7709,7 +7709,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "51a99830-0748-4db7-906b-86d2b8cb4527")
+			(uuid "7d6c8de3-7a50-4b00-8b92-0fb3b93d119d")
 		)
 		(instances
 			(project "GNSS"
@@ -7787,10 +7787,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "61556c07-3a3e-4230-8058-e33d85e8f000")
+			(uuid "df922652-6157-4e21-818c-de61e74bd075")
 		)
 		(pin "1"
-			(uuid "7ac7db97-1159-49cf-895b-ee715c79c821")
+			(uuid "2db7664b-2d25-4c6e-b24e-8393f5125343")
 		)
 		(instances
 			(project "GNSS"
@@ -7810,7 +7810,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e7d7bc4a-f10f-409e-a426-5ab619864d71")
 		(property "Reference" "FB14"
@@ -7867,10 +7867,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3f0c8457-7ece-4ffc-a1e0-aa6f469677c2")
+			(uuid "8ae97b10-c46c-4876-889a-57755830d3c9")
 		)
 		(pin "2"
-			(uuid "50b926ab-1e07-4185-8d83-a277e8dc52ec")
+			(uuid "2ac27c57-d4da-4606-8b06-a76823680906")
 		)
 		(instances
 			(project "GNSS"
@@ -7947,10 +7947,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f820013b-6cd2-4858-b0f5-b33065939bc0")
+			(uuid "8703bc58-b478-4c69-a60a-4a3dc896da85")
 		)
 		(pin "2"
-			(uuid "2f812e78-ab9c-4541-914a-db35c38a66df")
+			(uuid "716c4a0c-eb85-493a-8289-04aad353111a")
 		)
 		(instances
 			(project "GNSS"
@@ -8028,7 +8028,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "58e7f7ce-0f1f-46ab-adcc-f2af0a5e48bb")
+			(uuid "8df69591-a48d-4293-a862-b6075e08a0c4")
 		)
 		(instances
 			(project "GNSS"
@@ -8106,7 +8106,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "59e9ae7a-52a7-4272-8437-c3041f2390b2")
+			(uuid "f5b7d816-4e44-40fc-b672-580aa88bf17f")
 		)
 		(instances
 			(project "GNSS"

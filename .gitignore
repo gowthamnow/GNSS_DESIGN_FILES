@@ -1,0 +1,18 @@
+# KiCad lock files (created while a file is open)
+*.lck
+
+# KiCad automatic backups, autosaves and local history
+*-backups/
+.history/
+_autosave-*
+*.bak
+*-bak
+
+# KiCad caches (rebuilt automatically)
+fp-info-cache
+
+# Per-user view settings (open sheets, zoom, layer visibility)
+*.kicad_prl
+
+# Local tool configuration
+.mcp.json

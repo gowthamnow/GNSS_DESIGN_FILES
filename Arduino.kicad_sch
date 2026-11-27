@@ -1688,6 +1688,30 @@
 		)
 		(uuid "56ed5ed4-dfb0-442e-a1b3-1b2f7bd0201d")
 	)
+	(text "A0 divider: 0-5 V at the header reads 0-3.2 V at PA4 (ratio 0.643)."
+		(exclude_from_sim no)
+		(at 43.18 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "a7ec751a-364b-4942-9c0e-91e13d5800e1")
+	)
+	(text "A4/A5 and SDA/SCL go to separate MCU pins: shields must use the SDA/SCL pins for I2C."
+		(exclude_from_sim no)
+		(at 154.94 130.048 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "f6a00622-2ec7-41d5-9f08-4c432a1608c5")
+	)
 	(junction
 		(at 212.09 97.79)
 		(diameter 0)
@@ -1711,6 +1735,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9696ff71-19c1-4f1e-9274-e182c625e55f")
+	)
+	(junction
+		(at 66.04 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4fa3595-2909-42e6-aaa9-f10674fc4c68")
 	)
 	(no_connect
 		(at 157.48 80.01)
@@ -1759,6 +1789,16 @@
 			(type default)
 		)
 		(uuid "0fa6df3e-c944-4a6b-abdd-dc3d9f49e6a3")
+	)
+	(wire
+		(pts
+			(xy 44.45 121.92) (xy 55.88 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "125a1c1b-8334-49e6-b906-a54aa2daa150")
 	)
 	(wire
 		(pts
@@ -1949,6 +1989,26 @@
 			(type default)
 		)
 		(uuid "7418f082-5c21-409e-b7d9-836743f38bb9")
+	)
+	(wire
+		(pts
+			(xy 60.96 121.92) (xy 66.04 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dc3d64a-48e3-417d-82d2-7637a1f5803a")
+	)
+	(wire
+		(pts
+			(xy 66.04 121.92) (xy 73.66 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e881597-1ac7-4c46-9a88-6c7bef446ae1")
 	)
 	(wire
 		(pts
@@ -2190,6 +2250,26 @@
 		)
 		(uuid "f6a96664-074a-4b2c-a118-75173a82029d")
 	)
+	(label "A0_5V"
+		(at 44.45 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "902370e8-9884-453a-b91e-4c74c3869e0c")
+	)
+	(label "A0_5V"
+		(at 166.37 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb79b407-bfc2-43c4-84a5-419341e0ac51")
+	)
 	(global_label "AR_A1"
 		(shape input)
 		(at 166.37 92.71 0)
@@ -2299,30 +2379,6 @@
 		(uuid "2d4e2572-d653-49d7-8c96-169bbd605fec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 224.5095 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "AR_A0"
-		(shape input)
-		(at 166.37 90.17 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3139dfea-7335-4e5b-b70c-82475668cd44")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 174.9795 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2811,6 +2867,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "AR_A0"
+		(shape input)
+		(at 73.66 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1664953-d73d-441a-b03d-5bf7e68c3ec9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.38 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -3777,6 +3857,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 66.04 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "85cd2191-6408-40e0-b8d3-ca1bc6eda4ac")
+		(property "Reference" "#PWR0202"
+			(at 66.04 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 66.04 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 137.16 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a94ca439-b2c4-481a-9efa-c4494d2cdcc1")
+		)
+		(instances
+			(project "GNSS"
+				(path "/a70dad34-b24c-4b58-b91c-f14576b5da7d/c129ce73-fc4e-459a-b7eb-49148af5c1a5"
+					(reference "#PWR0202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 205.74 85.09 0)
 		(unit 1)
@@ -4249,6 +4407,87 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
+		(at 58.42 121.92 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d976c0aa-6ee4-4d55-952a-882324b0cdd2")
+		(property "Reference" "R83"
+			(at 58.42 119.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 58.42 124.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 200.66 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 200.66 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a36c7a79-b10c-4e84-a278-e1ba4a27965a")
+		)
+		(pin "1"
+			(uuid "1b57f164-d2a8-4354-af5f-866baab686e9")
+		)
+		(instances
+			(project "GNSS"
+				(path "/a70dad34-b24c-4b58-b91c-f14576b5da7d/c129ce73-fc4e-459a-b7eb-49148af5c1a5"
+					(reference "R83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
 		(at 78.74 80.01 180)
 		(unit 1)
 		(body_style 1)
@@ -4323,6 +4562,87 @@
 			(project "GNSS"
 				(path "/a70dad34-b24c-4b58-b91c-f14576b5da7d/c129ce73-fc4e-459a-b7eb-49148af5c1a5"
 					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 66.04 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5fa8567-7d65-4c1d-954a-df77e89ab5a8")
+		(property "Reference" "R84"
+			(at 68.07 123.825 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "18K"
+			(at 68.07 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 200.66 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 200.66 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "66c46d22-49da-435e-a1b1-ffc2cb37ec35")
+		)
+		(pin "1"
+			(uuid "682ef0c1-c842-4802-9db3-0635fae6d797")
+		)
+		(instances
+			(project "GNSS"
+				(path "/a70dad34-b24c-4b58-b91c-f14576b5da7d/c129ce73-fc4e-459a-b7eb-49148af5c1a5"
+					(reference "R84")
 					(unit 1)
 				)
 			)

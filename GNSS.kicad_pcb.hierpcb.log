@@ -1,0 +1,16 @@
+Plugin v0.0.1 running on KiCad 10.0.6 and Python 3.11.5 (main, Jan 23 2026, 07:39:48) [MSC v.1944 64 bit (AMD64)] on win32.
+Config file D:\GNSS\local_updated\GNSS_DESIGN_FILES\GNSS.kicad_pcb.hierpcb.json not found. Creating new one.
+
+├─ /power_2/
+├─ /imu/
+├─ /zed_z9p/
+├─ /usb_hub/
+├─ /controller/
+├─ /led&button/
+├─ /power_1/
+├─ /sd_card/
+├─ /ethernet/
+├─ /antenna/
+├─ /arduino/
+├─ /esp/
+├─ /can/

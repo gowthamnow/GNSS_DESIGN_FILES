@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 1.5,
-          "width": 1.5
+          "drill": 1.6,
+          "height": 2.4,
+          "width": 2.4
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -517,13 +517,21 @@
     "classes": [
       {
         "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
         "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
         "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -536,7 +544,7 @@
         "microvia_drill": 0.1,
         "name": "ETH_DIFF",
         "pcb_color": "rgb(255, 32, 0)",
-        "priority": 2,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.12,
         "tuning_profile": "",
@@ -546,7 +554,25 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.15,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "ETH_IMP",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
@@ -554,7 +580,7 @@
         "microvia_drill": 0.1,
         "name": "GNSS_RF",
         "pcb_color": "rgb(234, 64, 255)",
-        "priority": 0,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
         "tuning_profile": "",
@@ -572,7 +598,7 @@
         "microvia_drill": 0.1,
         "name": "USB_DIFF",
         "pcb_color": "rgb(218, 209, 255)",
-        "priority": 1,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.13,
         "tuning_profile": "",
@@ -638,6 +664,66 @@
       {
         "netclass": "ETH_DIFF",
         "pattern": "/ethernet/TD_P"
+      },
+      {
+        "netclass": "ETH_DIFF",
+        "pattern": "ETH_MDC"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "ETH_MDC"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "ETH_MDIO"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "ETH_MDC"
+      },
+      {
+        "netclass": "GNSS_RF",
+        "pattern": "RF_IN"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "ETH_TX_EN"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "ETH_TX_D1_P"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "ETH_TX_D0_P"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "ETH_REFCLK"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "ETH_INTR"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "/ethernet/XTAL_OUT"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "/ethernet/XTAL_IN"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "ETH_RX_D1_N"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "ETH_CRS_DV"
+      },
+      {
+        "netclass": "ETH_IMP",
+        "pattern": "ETH_RX_D0_N"
       }
     ]
   },
@@ -1026,7 +1112,7 @@
         "uuid": "a70dad34-b24c-4b58-b91c-f14576b5da7d"
       }
     ],
-    "used_designators": "F4",
+    "used_designators": "F3-5,L1-2,L4,D4,D13-14,T1,#PWR28,#PWR33,#PWR63,#PWR66,#PWR70,#PWR72-73,#PWR75,#PWR94-96,#PWR99-103,#PWR105-108,#PWR111-113,#PWR115-119,#PWR121,#PWR124,#PWR129,#PWR147-149,#PWR166-167,#PWR169-174,#PWR176-178,#PWR180-182,#PWR186-195,#PWR197-200,#PWR202-204,C53-54,C57-61,C64-70,C75-79,C81,C87-91,R4,R14,R21-26,R34-35,R39-43,R46-57,R74-75,R83-86,R91-92,#FLG2,#FLG8-9,#FLG13-15,#FLG17,J6-8,U4,U6,U8-9,U13,U15,U17,FB7-9,FB16-18,TP4-5,TP9-10,TP12,Y2,IC5",
     "variants": []
   },
   "sheets": [

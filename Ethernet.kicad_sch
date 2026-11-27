@@ -4249,16 +4249,6 @@
 		)
 		(uuid "283cfc35-6e96-429b-a2ae-3963d15606df")
 	)
-	(label "TD_P"
-		(at 110.49 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4d5eb1f6-9930-43a9-9f7d-a7f30051f0be")
-	)
 	(label "XTAL_OUT"
 		(at 115.57 93.98 180)
 		(effects
@@ -4269,26 +4259,6 @@
 		)
 		(uuid "559c0287-dd2f-4b14-8bc9-a5ce37429c2e")
 	)
-	(label "RD_P"
-		(at 106.68 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "66512c0f-ce5a-4131-be35-fd841471abe8")
-	)
-	(label "TD_N"
-		(at 110.49 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "715a7bd5-5495-43f6-a765-edbad9ce4c30")
-	)
 	(label "XTAL_IN"
 		(at 115.57 91.44 180)
 		(effects
@@ -4298,16 +4268,6 @@
 			(justify right bottom)
 		)
 		(uuid "90bf7d66-47cc-4fa7-a8f9-571405fc7fb3")
-	)
-	(label "RD_N"
-		(at 109.22 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb282c7b-0a26-438f-a848-bdb5781e25a6")
 	)
 	(label "XTAL_OUT"
 		(at 35.56 161.29 180)
